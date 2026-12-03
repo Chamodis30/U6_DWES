@@ -1,8 +1,11 @@
 <?php
+session_start();
+
 $host = 'localhost';
 $dbname = 'tienda';
 $user = 'root';
 $password = '';
+
 
 try {
     $pdo = new PDO(
